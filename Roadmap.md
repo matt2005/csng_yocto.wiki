@@ -7,8 +7,9 @@ Basic roadmap
 - [x] - Build x11 image with OpenAuto
 - [x] - Add crankshaft config files
 - [x] - Implement Splashscreen
+- [x] - Create Packagegroup for both images to use
 - [ ] - Build console image with OpenAuto
-- [ ] - Combine the 2 images into a new switchable image like existing csng
+- [ ] - Enable X11 image to revert to non-x11 as default unless specified in cfg.
 - [ ] - Setup Wifi client and hotspot modes
 - [ ] - Migrate csng scripts
 - [ ] - Implement migration/upgrade routine
